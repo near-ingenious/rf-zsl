@@ -221,8 +221,8 @@ If you use this code in your research, please cite our paper:
 @inproceedings{prity2025zeroshot,
   title={Zero-Shot Radio Frequency Signal Recognition via Multimodal Contrastive Learning},
   author={Prity, Jarin Alam and Mahdi, Akif},
-  booktitle={IEEE International Conference on Communications},
-  year={2025}
+  booktitle={},
+  year={2026}
 }
 ```
 
