@@ -1,0 +1,21 @@
+# Zero-Shot RF Signal Recognition via Multimodal Contrastive Learning
+# Python Dependencies
+
+# Core dependencies
+torch>=1.12.0
+torchvision>=0.13.0
+numpy>=1.21.0
+h5py>=3.6.0
+scipy>=1.7.0
+
+# Data processing and visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+scikit-learn>=1.0.0
+
+# Training utilities
+tensorboard>=2.9.0
+tqdm>=4.64.0
+
+# Optional: For faster data loading
+pillow>=9.0.0
